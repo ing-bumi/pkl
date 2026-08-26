@@ -46,6 +46,9 @@
             <?php echo "ini project magang"; ?>
         </h1>
         <p>Klik tulisan di atas untuk menguji JavaScript</p>
+        <nav>
+            <a href="#">Dhea</a>
+        </nav>
     </div>
 
     <script>
