@@ -36,6 +36,15 @@
             color: #666666;
             font-size: 14px;
         }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #333333;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
     </style>
 </head>
 <body>
@@ -46,6 +55,10 @@
             <?php echo "ini project magang"; ?>
         </h1>
         <p>Klik tulisan di atas untuk menguji JavaScript</p>
+        <nav>
+            <a href="dhea.php">Halaman Dhea</a>
+            <a href="tasya.php">Halaman Tasya</a>
+        </nav>
     </div>
 
     <script>
